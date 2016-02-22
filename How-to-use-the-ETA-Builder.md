@@ -1,4 +1,5 @@
 1. Download the builder and put it to a folder.
+[Download the DB Builder (Pre-release 0.0.1-SNAPSHOT)](https://github.com/mob41/KmbETA-DBBuilder/releases/tag/0.0.1-SNAPSHOT)
 ![1](http://mob41.github.io/images/KmbETA/builder1.png)
 ![1desc](http://mob41.github.io/images/KmbETA/builder2.png)
 2. Go to [KMB ETA Equiry page](http://www.kmb.hk/tc/services/eta_enquiry.html)
