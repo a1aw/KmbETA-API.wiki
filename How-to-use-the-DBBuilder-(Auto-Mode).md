@@ -1,4 +1,4 @@
-1. Download the latest release of DB Builder [[Link]](https://github.com/mob41/KmbETA-DBBuilder/releases/latest) and put it into a folder.
+1. [Download the latest release of DB Builder](https://github.com/mob41/KmbETA-DBBuilder/releases/latest) and put it into a folder.
 ![1](http://mob41.github.io/images/KmbETA/autoinstruct1.png)
 ![1desc](http://mob41.github.io/images/KmbETA/autoinstruct1desc.png)
 
