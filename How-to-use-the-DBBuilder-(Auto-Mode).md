@@ -17,5 +17,5 @@
 4. After a "long" period, when the builder built the database successfully:
 ![5](http://mob41.github.io/images/KmbETA/autoinstruct5.png)
 
-5. Finally, you got the bus_db properties file from the working directory.
+5. Finally, you got the bus_db.properties (```1.5.2-SNAPSHOT```) / kmbeta_db.json (```2.0.0-SNAPSHOT```) file from the working directory.
 ![6](http://mob41.github.io/images/KmbETA/autoinstruct6.png)
